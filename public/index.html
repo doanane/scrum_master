@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Desmond — Notifications Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Main page for Scrum Master HTML assignment + notifications demo -->
+  <header>
+    <div class="header-inner">
+      <h1>Desmond Opoku Anane</h1>
+      <p class="subtitle">Final-year Computer Science • University of Ghana</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>About Me</h2>
+      <p>Hello! I'm a final-year <b>Computer Science</b> student at the <i>University of Ghana</i>. I enjoy exploring new technologies and improving my skills in <u>software development</u>.</p>
+      <p>My goal is to build secure, useful software that helps people and businesses solve real problems.</p>
+    </section>
+
+    <section class="card">
+      <h2>Hobbies & Weekly Priorities</h2>
+      <div class="grid">
+        <div>
+          <h3>Hobbies</h3>
+          <ul>
+            <li>Coding</li>
+            <li>Playing football</li>
+            <li>Listening to music</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Weekly Priorities</h3>
+          <ol>
+            <li>Attend lectures</li>
+            <li>Work on projects</li>
+            <li>Study new programming concepts</li>
+            <li>Relax and recharge</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Daily Schedule</h2>
+      <table>
+        <thead>
+          <tr><th>Time</th><th>Activity</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>8:00 AM</td><td>Attend classes</td></tr>
+          <tr><td>12:00 PM</td><td>Lunch break</td></tr>
+          <tr><td>2:00 PM</td><td>Project work</td></tr>
+          <tr><td>6:00 PM</td><td>Relax / Review notes</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Contact Me</h2>
+      <form id="contactForm" class="contact-form">
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+        <input type="email" id="email" name="email" placeholder="Your email" required />
+        <textarea id="message" name="message" placeholder="Your message" rows="5" required></textarea>
+        <div class="row">
+          <button type="submit" id="sendBtn">Send Message</button>
+          <button type="button" id="clearBtn" class="muted">Clear</button>
+        </div>
+      </form>
+      <p class="note">Messages will be emailed to <strong>anane365221@gmail.com</strong> and broadcast to this page in real time.</p>
+    </section>
+  </main>
+
+  <div id="toast-container" aria-live="polite"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
